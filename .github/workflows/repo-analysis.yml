@@ -1,4 +1,4 @@
-# workflow-version: 026.11.02-Beta
+# workflow-version: 026.12.17
 name: Cytecs Enhanced Repository Analysis
 
 on:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 env:
-  WORKFLOW_VERSION: "026.11.02-Beta"
+  WORKFLOW_VERSION: "026.12.17"
 
 permissions:
   contents: read
